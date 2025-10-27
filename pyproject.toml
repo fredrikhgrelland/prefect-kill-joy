@@ -1,0 +1,18 @@
+[project]
+name = "prefect-kill-joy"
+version = "0.1.0"
+description = "Demo app"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "loguru>=0.7.3",
+    "prefect>=3.4.25",
+    "psutil>=7.1.2",
+    "typer>=0.19.2",
+]
+
+[project.scripts]
+kj = "kill_joy:app"
+
+[tool.uv]
+package = true
