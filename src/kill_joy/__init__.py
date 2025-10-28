@@ -348,7 +348,7 @@ def kill_joy(
                     "type": str(state.type),
                 },
                 "result": str(_result),
-                #"exception": str(_exception),
+                "exception": str(_exception),
                 # This was causing issues with serialization when exception is not None
                 # So we stringify it instead, and now it works fine
                 #"exception": _exception,
